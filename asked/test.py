@@ -1,12 +1,6 @@
-arr=[1,2,3]
-matrix=[[0,2,3],[1,0,3],[1,2,0]]
-# /print(*matrix, sep="\n")
-row_sum=0
-result=[]
-for i in range(len(matrix)):
-    for j in range(len(matrix[0])):
-        if i==j:
-            matrix[i][j]=arr[i]
-    row_sum+=sum(matrix[i])
-    result.append(row_sum)
-print(result)
+arr=[4,2,7,1,3]
+pivot=arr[len(arr)-1]
+print(pivot)
+
+
+arr1=[1,5,4,2,3]
